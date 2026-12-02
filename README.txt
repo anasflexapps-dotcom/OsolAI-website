@@ -19,3 +19,11 @@ AFTER GOING LIVE:
 - Create a 1200x630 social share image and add <meta property="og:image" content="https://osolai.com/assets/og.png">.
 - Fonts (Caladea, Inter) load from Google Fonts; self-host them later for max speed/privacy.
 - GSAP 3.15.1 is self-hosted in /assets. Review GSAP's license terms at gsap.com/standard-license.
+
+UPDATE 2026-12-03
+- New page: /portfolio (portfolio/index.html + 4 screenshots). "Portfolio" added to the menu and footer.
+- vercel.json enables clean URLs so /portfolio works. sitemap.xml now lists / and /portfolio.
+- Email m.anustechai@gmail.com added (footer, booking card, schema). Phone and social placeholders removed.
+- Calendly inline booking (calendly.com/m-anustechai/30min) is live in the audit section.
+- Pilot: 5 spots, founding rate locked 2 months, fit = 5+ new calls/leads a month. Setup time: 7 to 10 business days.
+- New pages: /privacy and /terms (linked in footer and booking consent line). No dashed placeholders remain.
