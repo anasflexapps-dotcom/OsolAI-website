@@ -21,9 +21,15 @@ AFTER GOING LIVE:
 - GSAP 3.15.1 is self-hosted in /assets. Review GSAP's license terms at gsap.com/standard-license.
 
 UPDATE 2026-12-03
-- New page: /portfolio (portfolio/index.html + 4 screenshots). "Portfolio" added to the menu and footer.
+- New page: /case-studies (case-studies/index.html + 4 screenshots). "Case Studies" in the menu and footer. /portfolio redirects to /case-studies (vercel.json).
 - vercel.json enables clean URLs so /portfolio works. sitemap.xml now lists / and /portfolio.
 - Email m.anustechai@gmail.com added (footer, booking card, schema). Phone and social placeholders removed.
 - Calendly inline booking (calendly.com/m-anustechai/30min) is live in the audit section.
 - Pilot: 5 spots, founding rate locked 2 months, fit = 5+ new calls/leads a month. Setup time: 7 to 10 business days.
 - New pages: /privacy and /terms (linked in footer and booking consent line). No dashed placeholders remain.
+
+SPEED UPDATE 2026-12-03
+- Hero headline paints immediately (no longer waits for the animation library).
+- Animation setup split into small idle-time steps; the scroll story is built only when a visitor scrolls near it.
+- Calendly widget loads only when the booking box is near the screen.
+- Google Fonts load without blocking the first paint; film-grain blend layer removed.

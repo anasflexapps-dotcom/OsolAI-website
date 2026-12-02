@@ -15,7 +15,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%230A4A50'/%3E%3Cpath d='M20 68L40 46L52 56L76 28M56 28H76V48' fill='none' stroke='%23EE9A1A' stroke-width='13' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&family=Inter:wght@400;500;600&display=swap">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&family=Inter:wght@400;500;600&display=swap"></noscript>
 <script>
 /* Animation is progressive: content is fully visible unless GSAP loads and motion is allowed. */
 (function(){var d=document.documentElement;if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('anim');setTimeout(function(){if(!window.__osolOK)d.classList.remove('anim')},4500)}})();
@@ -106,8 +107,6 @@ p+p{margin-top:1rem}
 .trust{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.7rem;font-size:.95rem;font-weight:500;color:var(--midnight)}
 .trust li{display:flex;gap:.6rem;align-items:center}
 .trust svg{width:18px;height:18px;flex:none;stroke:var(--teal);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.anim [data-h]{opacity:0}
-.anim #h1{visibility:hidden}
 
 /* inbox mock */
 .inbox{background:var(--midnight);color:var(--cream);border-radius:24px;padding:18px;box-shadow:0 40px 80px -40px rgba(4,36,42,.8),0 0 0 1px rgba(248,241,228,.08);position:relative}
@@ -318,9 +317,8 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
 .hero-copy{max-width:600px;position:relative}
 .cine-stage{position:absolute;top:72px;bottom:0;right:0;width:54%;height:calc(min(100%,100vh) - 72px);display:flex;align-items:center;justify-content:center;padding:0 clamp(12px,2vw,32px) 40px 0}#film{width:100%;height:100%;max-height:640px;overflow:hidden}.cine-stage{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%);mask-image:linear-gradient(90deg,transparent 0,#000 9%)}.cine-cap .rp[hidden]{display:none}.anim .cine-stage{visibility:hidden}.cine-day{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(800px 520px at 78% 30%,rgba(238,154,26,.16),transparent 70%),radial-gradient(900px 600px at 70% 70%,rgba(26,96,104,.35),transparent 70%)}.hero-copy{max-width:540px}.cine-cap .rp{pointer-events:auto;cursor:pointer;border:0;background:none;color:var(--mist);font:600 .78rem/1 var(--sans);letter-spacing:.04em;text-transform:none;display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .6rem;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(220,234,230,.35);transition:background .25s,color .25s}.cine-cap .rp:hover{background:var(--amber);color:var(--midnight);box-shadow:none}.cine-cap .rp svg{width:13px;height:13px}.no-js-film .rp{display:none}
 .cine-fx{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(4,36,42,.9) 0%,rgba(4,36,42,.5) 36%,rgba(4,36,42,0) 50%),radial-gradient(ellipse 80% 75% at 60% 50%,transparent 55%,rgba(2,18,21,.75) 100%)}
-.cine-fx::after{content:"";position:absolute;inset:0;opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .hero.cine h1{color:var(--cream)}
-#h1 .w.hl>span{color:var(--amber)}
+#h1 .hl{color:var(--amber)}
 .hero.cine .eyebrow{color:var(--mist)}.hero.cine .eyebrow::before{background:var(--amber)}
 .hero.cine .sub{color:#DCE7E4}.hero.cine .sub2{font-size:1rem;margin-top:.9rem;color:var(--soft)}
 .hero.cine .micro{color:var(--soft)}
@@ -378,7 +376,7 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
    <svg class="logo" viewBox="0 8 500.4 104" role="img" aria-label="Osol AI"><g transform="translate(0,10)"><circle class="disc" cx="50" cy="50" r="50"/><rect class="bar" x="23" y="64" width="13" height="16" rx="4"/><rect class="bar" x="43.5" y="54" width="13" height="26" rx="4"/><rect class="bar" x="64" y="42" width="13" height="38" rx="4"/><path d="M21 50L38 36L50 44L76 20M61 20H76V35" fill="none" stroke="#EE9A1A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g><use href="#wm" transform="translate(128,0)" fill="currentColor"/></svg>
   </a>
   <nav class="nav" aria-label="Main">
-   <a href="#story">How we fix it</a><a href="#services">Services</a><a href="/portfolio">Portfolio</a><a href="#pilot">Pilot program</a><a href="#faq">FAQ</a>
+   <a href="#story">How we fix it</a><a href="#services">Services</a><a href="/case-studies">Case Studies</a><a href="#pilot">Pilot program</a><a href="#faq">FAQ</a>
   </nav>
   <a class="btn sm" href="#audit" data-magnetic>Book a free funnel audit</a>
  </div>
@@ -396,7 +394,7 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
  <div class="wrap">
   <div class="hero-copy">
    <span class="eyebrow" data-h>AI-powered growth agency for small businesses</span>
-   <h1 id="h1">Grow faster. Without the guesswork.</h1>
+   <h1 id="h1">Grow faster. <span class="hl">Without the guesswork.</span></h1>
    <p class="sub" data-h>Osol AI fixes the leaks in your lead funnel and runs your social media with AI, so more of the people who find you become booked customers.</p>
    <p class="sub sub2" data-h>Slow replies, missed calls and follow-ups that never happen cost small businesses customers every week. We close those gaps, then keep your marketing running every month.</p>
    <div class="cta-row" data-h>
@@ -586,7 +584,7 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
     <p>30 minutes, Eastern time, 9am to 6pm. Pick a time that suits you below.</p>
     <!-- Calendly inline widget begin -->
     <div class="calendly-inline-widget" data-url="https://calendly.com/m-anustechai/30min" style="min-width:280px;height:700px;"></div>
-    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+    <noscript><a href="https://calendly.com/m-anustechai/30min">Open the booking calendar</a></noscript>
     <!-- Calendly inline widget end -->
     <p class="alt">Prefer email? Write to <a href="mailto:m.anustechai@gmail.com">m.anustechai@gmail.com</a></p>
     <small>By booking, you agree that Osol AI may contact you about your audit by phone, text or email. Message and data rates may apply. Reply STOP to opt out of texts. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms</a>.</small>
@@ -633,7 +631,7 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
    <p style="margin-top:.4rem">AI-powered growth agency for small businesses. A remote team based in Pakistan, serving U.S. businesses.</p>
   </div>
   <div><h4>Contact</h4><ul><li>osolai.com</li><li><a href="mailto:m.anustechai@gmail.com">m.anustechai@gmail.com</a></li><li>9am to 6pm Eastern</li></ul></div>
-  <div><h4>Links</h4><ul><li><a href="#story">How we fix it</a></li><li><a href="#services">Services</a></li><li><a href="/portfolio">Portfolio</a></li><li><a href="#pilot">Pilot program</a></li><li><a href="#faq">FAQ</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
+  <div><h4>Links</h4><ul><li><a href="#story">How we fix it</a></li><li><a href="#services">Services</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="#pilot">Pilot program</a></li><li><a href="#faq">FAQ</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
   <p class="copy">&copy; 2026 Osol AI. All rights reserved.</p>
  </div>
 </footer>
@@ -685,6 +683,28 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
     pio.observe(sentinel);
   }
 
+  /* Run work in small idle slices so the page never freezes */
+  var queue = [];
+  function later(fn) { queue.push(fn); if (queue.length === 1) setTimeout(pump, 60); }
+  function pump() {
+    var go = function () { var fn = queue.shift(); if (fn) fn(); if (queue.length) setTimeout(pump, 30); };
+    if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 800 }); else go();
+  }
+
+  /* Calendly: load the booking widget only when the booking box gets close */
+  var cal = $('.calendly-inline-widget');
+  if (cal) {
+    var loadCal = function () {
+      if (loadCal.done) return; loadCal.done = true;
+      var sc = document.createElement('script'); sc.src = 'https://assets.calendly.com/assets/external/widget.js'; sc.async = true;
+      document.body.appendChild(sc);
+    };
+    if ('IntersectionObserver' in window) {
+      var co = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { loadCal(); co.disconnect(); } }, { rootMargin: '900px 0px' });
+      co.observe(cal);
+    } else loadCal();
+  }
+
   /* ---------- GSAP (progressive enhancement) ---------- */
   function start() {
     if (!window.gsap || !window.ScrollTrigger) return;
@@ -692,6 +712,8 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
     if (reduce) return;
     gsap.registerPlugin(ScrollTrigger);
     ScrollTrigger.config({ ignoreMobileResize: true });
+    if (window.osolFilm) window.osolFilm();
+    later(function () {
 
     /* Magnetic buttons */
     if (canHover) {
@@ -707,24 +729,15 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
       });
     }
 
-    /* Hero load sequence */
-    var h1 = $('#h1');
-    var words = h1.textContent.trim().split(/\s+/);
-    h1.setAttribute('aria-label', h1.textContent.trim());
-    h1.innerHTML = words.map(function (w, i) { return '<span class="w' + (i > 1 ? ' hl' : '') + '" aria-hidden="true"><span>' + w + '</span></span>'; }).join(' ');
-    h1.style.visibility = 'visible';
-    var ht = gsap.timeline({ defaults: { ease: 'power3.out' }, delay: 0.55 });
-    ht.from('#h1 .w > span', { yPercent: 115, duration: 1, stagger: 0.09 }, 0)
-      .fromTo('.hero [data-h]', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.8, stagger: 0.09 }, 0.2);
-
     /* Cinematic hero: slow push-out as you scroll away */
-    if (window.osolFilm) window.osolFilm();
     gsap.to('.cine-stage', { yPercent: 10, opacity: 0.3, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
     gsap.matchMedia().add('(min-width: 960px)', function () {
       gsap.to('.hero-copy', { y: -70, opacity: 0.15, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
       gsap.to('.cine-cap, .scroll-cue', { opacity: 0, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: '30% top', scrub: true } });
     });
 
+    });
+    later(function () {
     /* Scroll reveals */
     ScrollTrigger.batch('.reveal', {
       start: 'top 88%', once: true,
@@ -748,6 +761,17 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
       ScrollTrigger.create({ trigger: s, start: 'top 72%', onEnter: function () { s.classList.add('on'); }, onLeaveBack: function () { s.classList.remove('on'); } });
     });
 
+    });
+    /* The scroll story is built only when the visitor gets near it, so it costs nothing at page load */
+    var storyEl = $('#story'), storyBuilt = false;
+    function buildStory() { if (storyBuilt) return; storyBuilt = true; later(storyInit); }
+    if ('IntersectionObserver' in window) {
+      var so = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { buildStory(); so.disconnect(); } }, { rootMargin: '0px 0px 120% 0px' });
+      so.observe(storyEl);
+      addEventListener('hashchange', buildStory);
+      if (location.hash) buildStory();
+    } else buildStory();
+    function storyInit() {
     /* ---------- The scroll story: fix the assets, plug in AI, grow ---------- */
     var steps = $$('#storyPin .step'), prog = $$('#storyPin .prog i');
     gsap.set('.lk-solid', { strokeDashoffset: 1 });
@@ -807,7 +831,8 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
       pin: true, scrub: 0.6, animation: tl, anticipatePin: 1, invalidateOnRefresh: true
     });
 
-    window.addEventListener('load', function () { ScrollTrigger.refresh(); });
+    ScrollTrigger.refresh();
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
