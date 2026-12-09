@@ -235,7 +235,7 @@ p+p{margin-top:1rem}
  .s4 .n{top:0}
 }
 
-/* trust + pilot */
+/* trust */
 .two{display:grid;gap:clamp(28px,4vw,56px);align-items:start}
 @media(min-width:960px){.two{grid-template-columns:1fr 1fr}}
 .ticks{list-style:none;display:grid;gap:.85rem;margin-top:1.5rem}
@@ -244,15 +244,6 @@ p+p{margin-top:1rem}
 .dark .ticks svg{stroke:var(--amber)}
 .founder{display:flex;gap:18px;align-items:center}
 .avatar{width:84px;height:84px;border-radius:50%;background:var(--teal);color:var(--cream);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:1.8rem;flex:none;box-shadow:0 0 0 4px var(--cream),0 0 0 6px var(--teal)}
-.pilot{background:linear-gradient(160deg,rgba(26,96,104,.55),rgba(4,36,42,.9));border:1px solid rgba(238,154,26,.5);border-radius:28px;padding:clamp(26px,4vw,44px);color:var(--soft)}
-.pilot h3{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--cream)}
-.pilot .cols{display:grid;gap:24px;margin-top:1.6rem}
-@media(min-width:700px){.pilot .cols{grid-template-columns:1fr 1fr}}
-.pilot h4{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:.7rem;font-weight:600}
-.pilot ul{list-style:none;display:grid;gap:.6rem;font-size:.98rem}
-.pilot li{position:relative;padding-left:1.25rem}
-.pilot li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--amber)}
-.pilot .fit{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid rgba(248,241,228,.18);font-size:.95rem}
 
 /* audit */
 .audit{display:grid;gap:clamp(28px,4vw,56px);align-items:start}
@@ -376,7 +367,7 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
    <svg class="logo" viewBox="0 8 500.4 104" role="img" aria-label="Osol AI"><g transform="translate(0,10)"><circle class="disc" cx="50" cy="50" r="50"/><rect class="bar" x="23" y="64" width="13" height="16" rx="4"/><rect class="bar" x="43.5" y="54" width="13" height="26" rx="4"/><rect class="bar" x="64" y="42" width="13" height="38" rx="4"/><path d="M21 50L38 36L50 44L76 20M61 20H76V35" fill="none" stroke="#EE9A1A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g><use href="#wm" transform="translate(128,0)" fill="currentColor"/></svg>
   </a>
   <nav class="nav" aria-label="Main">
-   <a href="#story">How we fix it</a><a href="#services">Services</a><a href="/case-studies">Case Studies</a><a href="#pilot">Pilot program</a><a href="#faq">FAQ</a>
+   <a href="#story">How we fix it</a><a href="#services">Services</a><a href="/case-studies">Case Studies</a><a href="#faq">FAQ</a>
   </nav>
   <a class="btn sm" href="#audit" data-magnetic>Book a free funnel audit</a>
  </div>
@@ -512,7 +503,7 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
  </div>
 </section>
 
-<!-- TRUST + PILOT -->
+<!-- TRUST -->
 <section class="sec" id="trust" aria-labelledby="h-trust">
  <div class="wrap">
   <div class="two">
@@ -540,30 +531,6 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
   </div>
  </div>
 </section>
-
-<section class="sec dark" id="pilot" aria-labelledby="h-pilot">
- <div class="wrap">
-  <div class="pilot reveal">
-   <span class="eyebrow">Pilot partner program</span>
-   <h3 id="h-pilot" style="margin-top:.8rem">We are opening 5 pilot spots for U.S. small businesses that lose leads to missed calls, slow replies and no follow-up.</h3>
-   <div class="cols">
-    <div><h4>What you get</h4><ul>
-     <li>Our funnel repair set up for you: an instant reply to new leads, missed-call text-back, automatic follow-up and a booking link</li>
-     <li>30 days live, with a 15-minute check-in every week</li>
-     <li>A day-30 report with your real numbers: leads, response times and bookings, including what did not work</li>
-     <li>No fee for our work. You pay only the phone and texting costs, at cost</li>
-     <li>No contract. At day 30 you choose to continue or stop. If you continue, your founding rate is locked for 2 months</li></ul></div>
-    <div><h4>What we ask</h4><ul>
-     <li>Your baseline numbers, and the access we need, within 5 business days</li>
-     <li>A 15-minute feedback call at day 30</li>
-     <li>If you are happy: a short written quote, permission to share one real result (with your name or anonymous, your choice), and a Google review if you are willing</li></ul></div>
-   </div>
-   <p class="fit"><b style="color:var(--cream)">Good fit:</b> a U.S. small business with 5 or more new calls or leads a month, where you make the decisions. <b style="color:var(--cream)">One promise:</b> we do not promise results. We promise to measure honestly and tell you what happened.</p>
-   <a class="btn" href="#audit" style="margin-top:1.5rem" data-magnetic>Apply for a pilot spot <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-  </div>
- </div>
-</section>
-
 <!-- AUDIT -->
 <section class="sec" id="audit" aria-labelledby="h-audit">
  <div class="wrap audit">
@@ -631,7 +598,7 @@ details[open] summary .pm::before,details[open] summary .pm::after{background:va
    <p style="margin-top:.4rem">AI-powered growth agency for small businesses. A remote team based in Pakistan, serving U.S. businesses.</p>
   </div>
   <div><h4>Contact</h4><ul><li>osolai.com</li><li><a href="mailto:m.anustechai@gmail.com">m.anustechai@gmail.com</a></li><li>9am to 6pm Eastern</li></ul></div>
-  <div><h4>Links</h4><ul><li><a href="#story">How we fix it</a></li><li><a href="#services">Services</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="#pilot">Pilot program</a></li><li><a href="#faq">FAQ</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
+  <div><h4>Links</h4><ul><li><a href="#story">How we fix it</a></li><li><a href="#services">Services</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="#faq">FAQ</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
   <p class="copy">&copy; 2026 Osol AI. All rights reserved.</p>
  </div>
 </footer>

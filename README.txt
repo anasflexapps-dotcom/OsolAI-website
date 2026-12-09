@@ -33,3 +33,6 @@ SPEED UPDATE 2026-12-03
 - Animation setup split into small idle-time steps; the scroll story is built only when a visitor scrolls near it.
 - Calendly widget loads only when the booking box is near the screen.
 - Google Fonts load without blocking the first paint; film-grain blend layer removed.
+
+UPDATE 2026-12-10
+- Pilot program removed everywhere: homepage section, menu and footer links, "Apply for a pilot spot" button on Case Studies, and the Terms line.
